@@ -1,1 +1,2 @@
-Welcome to the WP-Social-Bookmarking-Light wiki!
+# WP Social Bookmarking Light
+
