@@ -8,6 +8,8 @@ To: `labs.ninxit@gmail.com`
 
 [ギフト券 - Eメールタイプ](https://www.amazon.co.jp/gp/product/B005FOVUS2/)
 
+[Wishlist - ほしいものリスト](http://www.amazon.co.jp/registry/wishlist/234SVHP1HFGPR)
+
 ## Bitcoin
 
 Please Donate To Bitcoin Address:
