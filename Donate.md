@@ -14,3 +14,4 @@ Please Donate To Bitcoin Address:
 
 **1MLuaV3tnoDBq6ND1TvQeBfqdZ1oVmpQgc**
 
+![bitcoin_donate](https://cloud.githubusercontent.com/assets/97572/11658535/8c928386-9e06-11e5-9679-1d80579cccd3.jpg)
