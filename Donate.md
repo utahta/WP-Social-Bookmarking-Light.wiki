@@ -4,9 +4,7 @@
 
 To: `labs.ninxit@gmail.com`
 
-[Gift Cards - E-mail Delivery](https://www.amazon.com/gp/product/B004LLIKVU/)
-
-[ギフト券 - Eメールタイプ](https://www.amazon.co.jp/gp/product/B005FOVUS2/)
+[Gift Cards E-mail Delivery - ギフト券 Eメールタイプ](https://www.amazon.co.jp/gp/product/B005FOVUS2/)
 
 [Wishlist - ほしいものリスト](http://www.amazon.co.jp/registry/wishlist/234SVHP1HFGPR)
 
