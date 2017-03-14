@@ -1,4 +1,8 @@
-# Donate - 寄付
+# Donate
+
+## Gumroad
+
+[WP Social Bookmarking Light](https://gumroad.com/l/rWLrL)
 
 ## Bitcoin
 
