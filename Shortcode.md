@@ -1,4 +1,4 @@
-You can embed social bookmark buttons to your website using shortcode.
+You can embed the social bookmark buttons to your website using this shortcode.
 
 ## Tag
 
@@ -8,7 +8,7 @@ You can embed social bookmark buttons to your website using shortcode.
 
 | Key           | Default Value    |
 | ------------- |:----------------:|
-| services      | Enable Services  |
+| services      | Enabled Services |
 | link          | `get_permalink()`|
 | title         | `get_the_title()`|
 
