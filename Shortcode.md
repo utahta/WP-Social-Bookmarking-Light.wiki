@@ -1,4 +1,4 @@
-You can embed the social bookmark buttons to your website using this shortcode.
+You can embed the social bookmark buttons to your website using the shortcode [wsbl_embed].
 
 ## Tag
 
